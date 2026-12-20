@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-structurechart — Constantine &amp; Yourdon Structure Charts for LaTeX &amp; TikZ</title>
+  <meta name="description" content="Constantine & Yourdon Structure Charts (modules, library modules, call arrows, parallel descending/ascending data and control couples, conditional diamonds, loop arcs) for LaTeX and TikZ over modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-structurechart/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-structurechart/pt/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="favicon.svg" alt="modeltex-structurechart icon">
+        <span>ModelTeX<span class="suffix">-structurechart</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#quickref">Quick Reference</a>
+        <a href="#references">References</a>
+        <a href="https://github.com/xexeo/ModelTeX-structurechart">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page"><span class="flag flag-us"></span>EN</a>
+          <a href="pt/"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="logo.svg" alt="modeltex-structurechart logo"></div>
+        <div class="badges">
+          <span class="badge">In development · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">Constantine &amp; Yourdon · Structured Design</span>
+          <span class="badge">pdfLaTeX &amp; LuaLaTeX</span>
+        </div>
+        <h1>Constantine &amp; Yourdon structure charts in LaTeX &amp; TikZ</h1>
+        <p class="lead">Model hierarchical modular program architectures — modules, predefined library modules with sidebars, call arrows, parallel descending/ascending <strong>data couples (<code>o→</code>)</strong> and <strong>control couples (<code>●→</code>)</strong>, conditional diamonds, and loop arcs — over <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-structurechart">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (soon)</a>
+          <a class="btn btn-secondary" href="#quickref">Quick Reference</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Planned Architecture &amp; Scope</h2>
+        <p class="sec-sub">Currently in active implementation following the ModelTeX literate programming standard (<code>modeltex-structurechart.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">Modules</span>
+            <h3>Regular, Library &amp; Data Stores</h3>
+            <p>Standard program modules, predefined/library modules with vertical sidebars, external/data-only modules, and conditional diamonds anchored at module bases.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Couples &amp; Control</span>
+            <h3>Parallel Data &amp; Control Couples</h3>
+            <p>Descending parameter arrows and ascending return-value arrows offset cleanly beside call edges — hollow circle (<code>o→</code>) for data couples, filled circle (<code>●→</code>) for control flags — plus loop arcs.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Edge-Owned Couples &amp; Monochrome</h3>
+            <p>Models couples as DI edge-owned elements over <code>modeltex-base</code> with pure black-and-white <code>[monochrome]</code> output and dual-engine tests.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Quick Reference (Planned API)</h2>
+        <p class="sec-sub">Environment: <code>\begin{structurechart}[options] ... \end{structurechart}</code>. Final command reference and compiled examples will be published with <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">References, Standards &amp; Tools</h2>
+        <p class="sec-sub">Seminal Structured Design literature, complementary ModelTeX packages, and standards.</p>
+        <ul>
+          <li><a href="https://doi.org/10.1147/sj.132.0115" target="_blank" rel="noopener">Stevens, W. P., Myers, G. J., &amp; Constantine, L. L. (1974). Structured Design. IBM Systems Journal, 13(2), 115–139 (DOI: 10.1147/sj.132.0115)</a></li>
+          <li>Yourdon, E., &amp; Constantine, L. L. (1979). <em>Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design</em>. Prentice-Hall (no DOI).</li>
+          <li><a href="https://xexeo.github.io/ModelTeX-dfd/" target="_blank" rel="noopener">ModelTeX-dfd — Data Flow Diagrams (Structured Analysis companion)</a></li>
+          <li><a href="https://xexeo.github.io/ModelTeX-jackson/" target="_blank" rel="noopener">ModelTeX-jackson — Jackson Structured Programming &amp; System Development</a></li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>

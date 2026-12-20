@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-structurechart — Diagramas de Estrutura de Constantine &amp; Yourdon em LaTeX e TikZ</title>
+  <meta name="description" content="Diagramas de Estrutura de Constantine e Yourdon (módulos, módulos de biblioteca com barras laterais, chamadas, acoplamentos paralelos de dados e controle, losangos condicionais e arcos de laço) em LaTeX e TikZ sobre modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-structurechart/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-structurechart/pt/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="../favicon.svg" alt="Ícone modeltex-structurechart">
+        <span>ModelTeX<span class="suffix">-structurechart</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Visão Geral</a>
+        <a href="#quickref">Referência Rápida</a>
+        <a href="#references">Referências</a>
+        <a href="https://github.com/xexeo/ModelTeX-structurechart">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Idioma">
+          <a href="../"><span class="flag flag-us"></span>EN</a>
+          <a href="./" aria-current="page"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="../logo.svg" alt="Logo modeltex-structurechart"></div>
+        <div class="badges">
+          <span class="badge">Em desenvolvimento · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">Constantine &amp; Yourdon · Projeto Estruturado</span>
+          <span class="badge">pdfLaTeX e LuaLaTeX</span>
+        </div>
+        <h1>Diagramas de estrutura de Constantine e Yourdon em LaTeX e TikZ</h1>
+        <p class="lead">Modele arquiteturas hierárquicas modulares de programas — módulos, bibliotecas pré-definidas com barras laterais, chamadas, <strong>acoplamentos paralelos de dados (<code>o→</code>)</strong> e <strong>de controle (<code>●→</code>)</strong> descendo e subindo pelas setas, losangos condicionais e arcos de repetição — sobre <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-structurechart">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (em breve)</a>
+          <a class="btn btn-secondary" href="#quickref">Referência rápida</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura e Escopo Planejados</h2>
+        <p class="sec-sub">Em implementação ativa segundo o padrão de programação literária da família ModelTeX (<code>modeltex-structurechart.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">Módulos</span>
+            <h3>Regulares, Bibliotecas e Dados</h3>
+            <p>Módulos de programa padrão, módulos pré-definidos/biblioteca com barras verticais laterais, módulos de dados e losangos condicionais ancorados na base do chamador.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Acoplamentos e Controle</span>
+            <h3>Dados e Flags Paralelos à Chamada</h3>
+            <p>Mini-setas paralelas deslocadas ao lado da chamada: parâmetros descendo e retornos subindo, com círculo vazado (<code>o→</code> dados) ou preenchido (<code>●→</code> controle), além de arcos de laço.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Acoplamentos na Aresta e Monocromático</h3>
+            <p>Mapeia acoplamentos como elementos filhos da aresta no DI sobre <code>modeltex-base</code>, com saída estritamente P&amp;B <code>[monochrome]</code> e testes em pdfLaTeX/LuaLaTeX.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Referência Rápida (API Planejada)</h2>
+        <p class="sec-sub">Ambiente: <code>\begin{structurechart}[opções] ... \end{structurechart}</code>. A referência completa de comandos e os exemplos compilados serão publicados na <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">Referências, Padrões e Ferramentas</h2>
+        <p class="sec-sub">Literatura seminal de Projeto Estruturado, pacotes complementares da família ModelTeX e padrões.</p>
+        <ul>
+          <li><a href="https://doi.org/10.1147/sj.132.0115" target="_blank" rel="noopener">Stevens, W. P., Myers, G. J., &amp; Constantine, L. L. (1974). Structured Design. IBM Systems Journal, 13(2), 115–139 (DOI: 10.1147/sj.132.0115)</a></li>
+          <li>Yourdon, E., &amp; Constantine, L. L. (1979). <em>Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design</em>. Prentice-Hall (sem DOI).</li>
+          <li><a href="https://xexeo.github.io/ModelTeX-dfd/pt/" target="_blank" rel="noopener">ModelTeX-dfd — Diagramas de Fluxo de Dados (complemento da Análise Estruturada)</a></li>
+          <li><a href="https://xexeo.github.io/ModelTeX-jackson/pt/" target="_blank" rel="noopener">ModelTeX-jackson — Jackson Structured Programming e System Development</a></li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
